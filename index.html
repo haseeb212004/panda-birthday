@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Panda 🐼❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="background">
+        <div class="stars"></div>
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+    </div>
+
+    <!-- FLOATING DECORATIONS -->
+    <div id="floatingDecorations"></div>
+
+    <!-- =====================================================
+         AUDIO
+    ====================================================== -->
+
+    <!-- NORMAL BACKGROUND MUSIC -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="audio/background.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- CLICK SOUND -->
+    <audio id="clickSound" preload="auto">
+        <source src="audio/click.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- CORRECT ANSWER SOUND -->
+    <audio id="correctSound" preload="auto">
+        <source src="audio/correct.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- 🎂 BIRTHDAY MUSIC -->
+    <audio id="birthdayMusic" preload="auto">
+        <source src="audio/birthday.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- MUSIC BUTTON -->
+    <button id="musicButton" class="music-button">
+        🔇
+    </button>
+
+
+    <!-- =====================================================
+         SCENE 1
+    ====================================================== -->
+
+    <section id="scene1" class="scene active">
+
+        <div class="cinematic-container">
+
+            <div class="panda-wrapper">
+
+                <div class="panda-glow"></div>
+
+                <div class="panda">
+                    🐼
+                </div>
+
+            </div>
+
+            <div class="small-heading">
+                A LITTLE JOURNEY
+            </div>
+
+            <div class="story">
+
+                <p id="line1" class="story-line">
+                    Some people enter our life by chance...
+                </p>
+
+                <p id="line2" class="story-line">
+                    Some people stay because they choose to.
+                </p>
+
+                <p id="line3" class="story-line">
+                    And some become family...
+                </p>
+
+                <p id="line4" class="story-line special-line">
+                    without sharing our blood. ❤️
+                </p>
+
+            </div>
+
+            <div id="divider" class="divider">
+
+                <span></span>
+
+                <div>✦</div>
+
+                <span></span>
+
+            </div>
+
+            <button id="beginButton" class="begin-button">
+
+                BEGIN THE JOURNEY
+
+                <b>→</b>
+
+            </button>
+
+            <div class="hint">
+                Tap to begin...
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SCENE 2
+    ====================================================== -->
+
+    <section id="scene2" class="scene">
+
+        <div class="quiz-page">
+
+            <div class="quiz-top">
+
+                <div class="quiz-label">
+                    CHAPTER 01
+                </div>
+
+                <h1>
+                    How well do you know<br>
+                    <span>Panda? 🐼</span>
+                </h1>
+
+                <p>
+                    Let's see if you can answer<br>
+                    a few questions about yourself.
+                </p>
+
+            </div>
+
+            <div class="quiz-card">
+
+                <div class="quiz-progress">
+
+                    <div id="progressText">
+                        QUESTION 1 OF 5
+                    </div>
+
+                    <div class="progress-bar">
+
+                        <div id="progressFill"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="question-icon">
+                    🐼
+                </div>
+
+                <div id="question" class="quiz-question">
+                </div>
+
+                <div id="answers" class="answers">
+                </div>
+
+                <div id="reaction" class="reaction">
+                </div>
+
+                <button id="nextQuestion"
+                        class="next-question hidden">
+
+                    NEXT QUESTION
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+            <div class="quiz-footer">
+
+                🐾
+
+                A little test before the story continues...
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SCENE 3
+    ====================================================== -->
+
+    <section id="scene3" class="scene">
+
+        <div class="memory-page">
+
+            <div id="memoryIntro" class="memory-intro">
+
+                <div class="memory-panda">
+                    🐼
+                </div>
+
+                <div class="memory-label">
+                    CHAPTER 02
+                </div>
+
+                <h1>
+                    Every story has<br>
+                    <span>a beginning.</span>
+                </h1>
+
+                <p>
+                    Ours began somewhere we<br>
+                    probably never expected.
+                </p>
+
+                <div class="sih-badge">
+                    SIH 2025
+                </div>
+
+                <button id="rememberButton"
+                        class="memory-button">
+
+                    DO YOU REMEMBER?
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+            <div id="timeline"
+                 class="timeline-container">
+
+                <div class="timeline-header">
+
+                    <div>
+                        SIH 2025
+                    </div>
+
+                    <span>
+                        THE BEGINNING
+                    </span>
+
+                </div>
+
+                <div class="timeline">
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-number">
+                            01
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <div class="timeline-icon">
+                                🚌
+                            </div>
+
+                            <div>
+
+                                <h2>
+                                    The Journey
+                                </h2>
+
+                                <p>
+                                    It started as just another
+                                    journey towards the SIH 2025
+                                    finale.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-number">
+                            02
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <div class="timeline-icon">
+                                ✨
+                            </div>
+
+                            <div>
+
+                                <h2>
+                                    Two People
+                                </h2>
+
+                                <p>
+                                    Somewhere along that journey,
+                                    two people who didn't know
+                                    each other became part of
+                                    the same story.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-number">
+                            03
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <div class="timeline-icon">
+                                💬
+                            </div>
+
+                            <div>
+
+                                <h2>
+                                    Conversations
+                                </h2>
+
+                                <p>
+                                    Small conversations slowly
+                                    became comfortable conversations.
+                                    And somehow, talking became easy.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-number">
+                            04
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <div class="timeline-icon">
+                                ❤️
+                            </div>
+
+                            <div>
+
+                                <h2>
+                                    Something Changed
+                                </h2>
+
+                                <p>
+                                    What started as a simple meeting
+                                    slowly became a bond that meant
+                                    much more than either of us expected.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item final-timeline">
+
+                        <div class="timeline-number">
+                            🐼
+                        </div>
+
+                        <div class="timeline-content">
+
+                            <div class="timeline-icon">
+                                ❤️
+                            </div>
+
+                            <div>
+
+                                <h2>
+                                    And Then...
+                                </h2>
+
+                                <p>
+                                    Somewhere along the way,
+                                    you stopped being someone I met.
+                                </p>
+
+                                <strong>
+                                    You became my Panda.
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <button id="continueButton"
+                        class="continue-button">
+
+                    THERE'S MORE TO THIS STORY
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SCENE 4
+    ====================================================== -->
+
+    <section id="scene4" class="scene">
+
+        <div class="emotional-page">
+
+            <div class="chapter-label">
+                CHAPTER 03
+            </div>
+
+            <div class="heart-symbol">
+                ♡
+            </div>
+
+            <h1 class="emotional-title">
+
+                The person<br>
+
+                <span>who stayed.</span>
+
+            </h1>
+
+            <div class="emotional-lines">
+
+                <p>
+                    There were times when things
+                    weren't easy.
+                </p>
+
+                <p>
+                    Times when I didn't really know
+                    what to say.
+                </p>
+
+                <p>
+                    And somehow...
+                </p>
+
+                <p class="highlight-text">
+                    You listened.
+                </p>
+
+                <p class="highlight-text">
+                    You encouraged.
+                </p>
+
+                <p class="highlight-text">
+                    You stayed.
+                </p>
+
+            </div>
+
+            <div class="emotional-reveal">
+
+                <div class="line"></div>
+
+                <p>
+                    You probably don't realize
+                    how much those little things meant.
+                </p>
+
+                <div class="line"></div>
+
+            </div>
+
+            <button id="scene4Button"
+                    class="continue-button">
+
+                THERE'S SOMETHING I WANT YOU TO KNOW
+
+                <span>→</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SCENE 5
+    ====================================================== -->
+
+    <section id="scene5" class="scene">
+
+        <div class="panda-story-page">
+
+            <div class="chapter-label">
+                CHAPTER 04
+            </div>
+
+            <div class="big-panda">
+                🐼
+            </div>
+
+            <div class="panda-question">
+                So...
+            </div>
+
+            <h1 class="panda-title">
+
+                Why do I call you
+
+                <span>
+                    Panda?
+                </span>
+
+            </h1>
+
+            <div class="panda-reveal">
+
+                <div class="panda-card">
+
+                    <div class="card-icon">
+                        🐼
+                    </div>
+
+                    <h2>
+                        Maybe because...
+                    </h2>
+
+                    <p>
+                        you're soft-hearted,
+                        kind and somehow
+                        impossible not to care about.
+                    </p>
+
+                </div>
+
+                <div class="panda-card">
+
+                    <div class="card-icon">
+                        ❤️
+                    </div>
+
+                    <h2>
+                        Maybe because...
+                    </h2>
+
+                    <p>
+                        behind that cute Panda name
+                        is someone with a heart that
+                        genuinely cares about people.
+                    </p>
+
+                </div>
+
+                <div class="panda-card">
+
+                    <div class="card-icon">
+                        🤍
+                    </div>
+
+                    <h2>
+                        Or maybe...
+                    </h2>
+
+                    <p>
+                        because somewhere along the way,
+                        calling you Panda just felt
+                        completely natural.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="sister-reveal">
+
+                <div class="small-heart">
+                    ♥
+                </div>
+
+                <p>
+                    Blood doesn't always decide
+                    who becomes family.
+                </p>
+
+                <strong>
+                    Sometimes the heart does.
+                </strong>
+
+            </div>
+
+            <button id="scene5Button"
+                    class="continue-button">
+
+                ONE LAST CHAPTER
+
+                <span>→</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SCENE 6 — SLOW FINAL CHAPTER
+    ====================================================== -->
+
+    <section id="scene6" class="scene">
+
+        <div class="final-page">
+
+            <div class="final-stars">
+                ✦
+            </div>
+
+            <div class="chapter-label">
+                THE FINAL CHAPTER
+            </div>
+
+            <!-- FINAL INTRO -->
+
+            <div id="finalIntro"
+                 class="final-intro">
+
+                <div class="final-panda">
+                    🐼
+                </div>
+
+                <p class="final-small-text">
+                    And now...
+                </p>
+
+                <h1>
+                    There's something<br>
+                    <span>I want to tell you.</span>
+                </h1>
+
+                <button id="startFinalButton"
+                        class="final-next-button">
+
+                    I'M READY
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- MESSAGE 1 -->
+
+            <div id="finalStep1"
+                 class="final-step">
+
+                <div class="step-number">
+                    01
+                </div>
+
+                <p>
+                    Panda...
+                </p>
+
+                <button class="final-next-button"
+                        onclick="showFinalStep(2)">
+
+                    CONTINUE
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- MESSAGE 2 -->
+
+            <div id="finalStep2"
+                 class="final-step">
+
+                <div class="step-number">
+                    02
+                </div>
+
+                <p>
+                    If someone had told me during
+                    our SIH 2025 journey that one day
+                    you would become one of the closest
+                    people in my heart...
+                </p>
+
+                <button class="final-next-button"
+                        onclick="showFinalStep(3)">
+
+                    CONTINUE
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- MESSAGE 3 -->
+
+            <div id="finalStep3"
+                 class="final-step">
+
+                <div class="step-number">
+                    03
+                </div>
+
+                <p>
+                    I probably wouldn't have believed them.
+                </p>
+
+                <p>
+                    But life has a funny way of bringing
+                    the right people into our lives.
+                </p>
+
+                <button class="final-next-button"
+                        onclick="showFinalStep(4)">
+
+                    CONTINUE
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- MESSAGE 4 -->
+
+            <div id="finalStep4"
+                 class="final-step">
+
+                <div class="step-number">
+                    04
+                </div>
+
+                <p>
+                    And I'm genuinely grateful...
+                </p>
+
+                <p class="highlight-message">
+                    that it brought you into mine. ❤️
+                </p>
+
+                <button class="final-next-button"
+                        onclick="showFinalStep(5)">
+
+                    CONTINUE
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- 🎂 BIRTHDAY -->
+
+            <div id="finalStep5"
+                 class="final-step birthday-step">
+
+                <div class="birthday-crown">
+                    ✨
+                </div>
+
+                <div class="birthday-text">
+                    HAPPY BIRTHDAY
+                </div>
+
+                <h2>
+                    Yaazhisai
+                </h2>
+
+                <div class="birthday-decoration">
+
+                    <span>♡</span>
+
+                    <span>🐼</span>
+
+                    <span>♡</span>
+
+                </div>
+
+                <p>
+                    To my lovable Panda ❤️
+                </p>
+
+                <button class="final-next-button"
+                        onclick="showFinalStep(6)">
+
+                    THERE'S MORE
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- PERSONAL LETTER -->
+
+            <div id="finalStep6"
+                 class="final-step letter-step">
+
+                <div class="step-number">
+                    06
+                </div>
+
+                <p>
+                    Thank you for listening to my
+                    sorrows when I needed someone.
+                </p>
+
+                <p>
+                    Thank you for being there during
+                    my low times.
+                </p>
+
+                <p>
+                    Thank you for encouraging me
+                    when I needed it.
+                </p>
+
+                <p class="highlight-message">
+                    And most importantly...
+                </p>
+
+                <strong>
+                    Thank you for being my sister.
+                </strong>
+
+                <p class="blood-line">
+                    Not because we share the same blood,
+                    but because we share something
+                    much more meaningful.
+                </p>
+
+                <div class="heart-divider">
+                    ─── ♥ ───
+                </div>
+
+                <p>
+                    I hope this new year of your life
+                    brings you everything your
+                    beautiful heart deserves.
+                </p>
+
+                <p class="highlight-message">
+                    Stay kind. Stay the same beautiful soul.
+                    And never stop being Panda. 🐼
+                </p>
+
+                <button id="finalSurpriseButton"
+                        class="final-next-button">
+
+                    ONE LAST SURPRISE 🎁
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- LAST SURPRISE -->
+
+            <div id="finalStep7"
+                 class="final-step last-surprise">
+
+                <div class="huge-panda">
+                    🐼
+                </div>
+
+                <h2>
+                    No matter where life takes us...
+                </h2>
+
+                <p>
+                    I'll always be grateful that
+                    one SIH journey brought my
+                    Panda into my life.
+                </p>
+
+                <div class="forever">
+                    ❤️
+                </div>
+
+                <h3>
+                    Happy Birthday, Panda.
+                </h3>
+
+                <p class="small-final">
+                    — From your brother ❤️
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
